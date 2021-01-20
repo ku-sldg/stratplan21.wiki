@@ -1,1 +1,1 @@
-Welcome to the stratplan21 wiki!
+[[Infrastructure|Infrastructure]]
