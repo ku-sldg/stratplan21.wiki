@@ -1,4 +1,3 @@
-# Infrastructure
 ## Computing
 * File Server
 * Network
