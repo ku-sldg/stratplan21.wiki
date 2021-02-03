@@ -2,23 +2,24 @@
 
 ### Increase Student Population
 * Undergraduate
-	* NSF REU Colony
-	* Industry sponsors UGs
-	* ITTC easier to find
+	* NSF/NSA/??? REU Colony
+	* Industry sponsored UGs
+	* Make ITTC easier to find
 * MS
-	* Research MS only
-	* Continue SFS
-	* Nothing to do here
+	* Support for research MS
+	* Continue SFS 
+	* Increase internship presence at national labs
 * PhD
 	* Improve applicant pool
-	* Provide advisng at ITTC
+	* Provide advising at ITTC
 	* Travel funding
 	* Fellowship support
+	* Increase internship presence at national labs
 
 ### ITTC Graduate Studies Office
 * EECS/College graduate office in ITTC space
 * Assure graduate coursework supports research needs
-* EECS PhD program review
+* Joint I2S/CReSIS EECS PhD program review to preserve relevance
 
 ## Research
 
@@ -35,18 +36,27 @@
 	* Research Professionals
 	
 ### Publication
-* Encouragement
-* Recognition
-* Travel
+* Encouragement to publish
+* Recognition for significant publication
+* Travel support for students
+* Sponsorship of conferences at KU/I2S
+* Maintain conference/journal hit-lists
 
 ### Products
-* Archive & Distribution
+* Archive & Distribution of software/hardware
+* Patents/IP/Startups
 * Research Professionals
-* 
+
 ## Service
+* Research-centered faculty mentoring
 * Seminar series
 * Student organization service
 * PM/PD in Washington
 * Advising to State and Region
 
-#ittc/strategic
+## Incentives
+* How do we convince I2S people to do more?
+* Recognition and publicity through I2S & KU
+* Resources such as PhD/Postdoc support
+* Mini-DP funding like Ripple is doing
+* Camaraderie 
