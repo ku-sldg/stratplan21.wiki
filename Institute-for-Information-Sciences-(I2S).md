@@ -42,5 +42,3 @@
 ---
 
 Changes to our overall structure and name should be considered. *Center* becomes *institute* and *labs* become *centers* and faculty will have associated labs. Facilities remain the same.
-
-#ittc/strategic
