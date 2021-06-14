@@ -48,13 +48,25 @@
 * Kansas Applied Research Lab (KARL)
 * RF Measurement Lab (RF Lab)
 * Compute Lab (Old Cold Room)
+* Optics Lab (Ron, Alessandro, Shima)
+* HPC Lab (Cluster & File Storage)
 * Cyberphysical Lab (New)
 * Cybersecurity Lab (New, Virtual)
-* Optics Lab (Ron, Alessandro, Shima)
+* Blockchain Lab (New, Virtual)
 ---
 
 *Center* becomes *Institute* and *Lab* becomes *Center* and faculty will have associated labs. Facilities remain the same. This is consistent with how other KU research centers are structure.
 
 Centers and Center Directors will plan initiatives and organize research efforts. Center Directors will have an annual budget based on Center's overhead.  Center Directors will have an associated stipend.
 
+Education and Outreach will be a standing Center focused on educational technology and education-based outreach. The objective is for Education and Outreach to be 100% grant funded with the exception of the Associate Director. Strong feelings among PIs that this is a substantial growth area.
+
 Research PIs are professional research scientists, what we used to call research faculty.  They have all the responsibilities and privileges as tenure track faculty without the teaching and department service.  The intent is for Research PIs to be partially grant funded.
+
+Associate Director Operations will be an I2S PI who plays the same role as our now defunct Associate Director position.  Associate Director Operations will have an associated stipend.
+
+Tech Staff Director and Admin Staff Director will represent and assist I2S staff.  This role is less oversight and more support.
+
+Standing Centers are core I2O Centers that define our research areas.  They will be reviewed and updated regularly.  Contract Centers are I2O Centers associated with specific contracts with defined funding periods.  They may become Core Centers, but start their lives as contract activities.
+
+Facilities define our available resources.  They are both physical and virtual.  Our current labs will become facilities and we will add new facilities to support ongoing research.  The Old Cold Room will become a physical space with controlled access to specialized computing.  This will alleviate space issues in the current RF lab.
