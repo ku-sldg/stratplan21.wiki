@@ -2,9 +2,9 @@
 
 ## Director
 ### Faculty PIs
-* Faculty Labs
-* Student Researchers
-* Postdoc Researchers
+* Faculty Labs - Associated with individual faculty members as a way of organizing students and researchers.
+* Student Researchers - Grad, MS, PhD
+* Postdoc Researchers - Postdocs
 
 ### Research PIs
 * Faculty Labs
@@ -12,9 +12,9 @@
 * Postdoc Researchers
 
 ### Associate Director Education & Outreach
-* Industry Liaison
-* Communications
-* Research Scientists
+* Industry Liaison - Outreach to industry working with KUOR
+* Outreach - Communications with constituents, event planning
+* Research Scientists - Research scientists working in educational technologies and/or industry research
 
 ### Associate Director Operations
 * Facilities
@@ -24,8 +24,9 @@
 * Policies
 
 #### Office Manager (Admin Staff)
-* Grants Administration Staff
-* Outreach 
+* Assistant to Director
+* Grants Administrator
+* Communications
 * Proposal Prep
 
 #### Tech Staff Director (Tech Staff)
@@ -52,4 +53,8 @@
 * Optics Lab (Ron, Alessandro, Shima)
 ---
 
-*Center* becomes *Institute* and *Lab* become *Center* and faculty will have associated labs. Facilities remain the same.  This is consistent with how other KU research centers are structure.
+*Center* becomes *Institute* and *Lab* becomes *Center* and faculty will have associated labs. Facilities remain the same. This is consistent with how other KU research centers are structure.
+
+Centers and Center Directors will plan initiatives and organize research efforts. Center Directors will have an annual budget based on Center's overhead.  Center Directors will have an associated stipend.
+
+Research PIs are professional research scientists, what we used to call research faculty.  They have all the responsibilities and privileges as tenure track faculty without the teaching and department service.  The intent is for Research PIs to be partially grant funded.
