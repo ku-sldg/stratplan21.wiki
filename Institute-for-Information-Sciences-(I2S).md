@@ -32,12 +32,16 @@
 * Sysadmin Staff
 * Technical Staff
 
-## Institute Centers
+## Standing Centers
 * Radar & Remote Sensing - Shannon Blunt
 * High Assurance & Secure Systems - Bo Luo
 * Materials and Optics - Ron Hui
 * Communications & Networking - Pending
 * Mathematical & Scientific Computing - Pending
+
+## Contract Centers
+* CHASSI - Michael Branicky
+* SoS Tablet - Perry Alexander
 
 ## Institute Facilities
 * Kansas Applied Research Lab (KARL)
