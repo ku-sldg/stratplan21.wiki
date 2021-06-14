@@ -1,44 +1,51 @@
-## Director
-* Faculty PIs
-	* Faculty Labs
-	* Student Researchers
-	* Postdoc Researchers
-* Research PIs
-	* Faculty Labs
-	* Student Researchers
-	* Postdoc Researchers
-* Associate Director Education & Outreach
-	* Industry Liaison
-	* Communications
-	* Research Scientists
+# Institute for Information Sciences
 
-* Associate Director Operations
-	* Facilities
-	* Space
-	* Visiting Scholars
-	* Student Org
-	* Policies
-	* Office Manager (Admin Staff)
-		* Grants Administration Staff
-		* Outreach 
-		* Proposal Prep
-	* Tech Staff Director (Tech Staff)
-		* Sysadmin Staff
-		* Technical Staff
+## Director
+### Faculty PIs
+* Faculty Labs
+* Student Researchers
+* Postdoc Researchers
+
+### Research PIs
+* Faculty Labs
+* Student Researchers
+* Postdoc Researchers
+
+### Associate Director Education & Outreach
+* Industry Liaison
+* Communications
+* Research Scientists
+
+### Associate Director Operations
+* Facilities
+* Space
+* Visiting Scholars
+* Student Org
+* Policies
+
+#### Office Manager (Admin Staff)
+* Grants Administration Staff
+* Outreach 
+* Proposal Prep
+
+#### Tech Staff Director (Tech Staff)
+* Sysadmin Staff
+* Technical Staff
 
 ## Institute Centers
-* Radar & Remote Sensing
-* High Assurance & Secure Systems
-* Materials and Optics
-* Communications & Networking
-* Mathematical & Scientific Computing
+* Radar & Remote Sensing - Shannon Blunt
+* High Assurance & Secure Systems - Bo Luo
+* Materials and Optics - Ron Hui
+* Communications & Networking - Pending
+* Mathematical & Scientific Computing - Pending
 
 ## Institute Facilities
-* Kansas Applied Research Lab
-* RF Lab
-* Cold Room Lab
-* Embedded Systems Lab
-* Optics Lab
+* Kansas Applied Research Lab (KARL)
+* RF Measurement Lab (RF Lab)
+* Compute Lab (Old Cold Room)
+* Cyberphysical Lab (New)
+* Cybersecurity Lab (New, Virtual)
+* Optics Lab (Ron, Alessandro, Shima)
 ---
 
-Changes to our overall structure and name should be considered. *Center* becomes *institute* and *labs* become *centers* and faculty will have associated labs. Facilities remain the same.
+*Center* becomes *Institute* and *Lab* become *Center* and faculty will have associated labs. Facilities remain the same.  This is consistent with how other KU research centers are structure.
