@@ -6,7 +6,7 @@
 * Student Researchers - Grad, MS, PhD
 * Postdoc Researchers - Postdocs
 
-### Research PIs
+### Research Faculty PIs
 * Faculty Labs
 * Student Researchers
 * Postdoc Researchers
