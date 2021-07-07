@@ -36,13 +36,12 @@
 ## Standing Centers
 * Radar & Remote Sensing - Shannon Blunt
 * High Assurance & Secure Systems - Bo Luo
-* Materials and Optics - Ron Hui
-* Communications & Networking - Pending
-* Mathematical & Scientific Computing - Pending
+* Communications, Networking & Optics - Ron Hui
+* Mathematical & Scientific Computing - Suzanne Shontz
 
 ## Contract Centers
 * CHASSI - Michael Branicky
-* SoS Tablet - Perry Alexander
+* SoS Lablet - Perry Alexander
 
 ## Institute Facilities
 * Kansas Applied Research Lab (KARL)
@@ -54,6 +53,8 @@
 * Cybersecurity Lab (New, Virtual)
 * Blockchain Lab (New, Virtual)
 ---
+7 July 2021 - Updated Center list to include Suzanne as Director of the mathematics & scientific computing lab.
+7 July 2021 - Updated Center list to combine Optics and Comm & Networking under Ron.
 
 *Center* becomes *Institute* and *Lab* becomes *Center* and faculty will have associated labs. Facilities remain the same. This is consistent with how other KU research centers are structure.
 
