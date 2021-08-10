@@ -49,7 +49,7 @@ Sustain and grow national leadership in the creation, dissemination, and commerc
 * Sysadmin Staff
 * Technical Staff
 
-## Facilities
+# Institute Facilities
 * Kansas Applied Research Lab (KARL)
 * RF Measurement Lab (RF Lab)
 * Compute Lab (Old Cold Room)
