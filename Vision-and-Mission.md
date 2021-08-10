@@ -9,14 +9,16 @@ Sustain and grow national leadership in the creation, dissemination, and commerc
 
 # Organization
 ## Institute Centers
+Institute Centers organize faculty by research area and by project.  Stating Centers exist indefinitely to provide community, share resources, and perform collaborative research.  Award Based Centers result from center-level grants to provide visibility and community.
+
 ### Standing Centers
-* Radar & Remote Sensing - Shannon Blunt
-* High Assurance & Secure Systems - Bo Luo
-* Communications, Networking & Optics - Ron Hui
-* Mathematical & Scientific Computing - Suzanne Shontz
+* Radar & Remote Sensing - Shannon Blunt, Director
+* High Assurance & Secure Systems - Bo Luo, Director
+* Communications, Networking & Optics - Ron Hui, Director
+* Mathematical & Scientific Computing - Suzanne Shontz, Director
 ### Award Based Centers
-* CHASSI (Pending) - Michael Branicky
-* Science of Security Lablet - Perry Alexander
+* CHASSI (Pending) - Michael Branicky, Lead PI
+* Science of Security Lablet - Perry Alexander, Lead PI
 
 ## Institute People
 ### Director
@@ -49,7 +51,7 @@ Sustain and grow national leadership in the creation, dissemination, and commerc
 * Sysadmin Staff
 * Technical Staff
 
-# Institute Facilities
+# Facilities
 * Kansas Applied Research Lab (KARL)
 * RF Measurement Lab (RF Lab)
 * Compute Lab (Old Cold Room)
