@@ -40,9 +40,9 @@ Responsible for facilities and space, visiting scholars, the I2S student organiz
 
 ### Admin Staff
 * Assistant to Director
-* Grants Administrator
+* Grants Administrator (Proposed)
 * Communications
-* Proposal Prep
+* Proposal Prep (Proposed)
 
 ### Tech Staff
 * Sysadmin Staff

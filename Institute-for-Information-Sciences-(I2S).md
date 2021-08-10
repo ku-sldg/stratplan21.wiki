@@ -1,72 +1,59 @@
+# Institute for Information Sciences
+## Vision Statement
+Sustain and grow national leadership in the creation, dissemination, and commercialization of new technologies in computer systems, communication systems, and radar systems. 
 
-## Director
-### Faculty PIs
-* Faculty Labs - Associated with individual faculty members as a way of organizing students and researchers.
-* Student Researchers - Grad, MS, PhD
-* Postdoc Researchers - Postdocs
+## Mission Statement
+* Basic and Applied Research - To create and disseminate fundamental knowledge and new technologies
+* Advanced Workforce Development - To educate and train students for technology leadership; and
+* Science and Technology Service - To provide state, national, and international leadership for next generation information infrastructure
 
-### Research Faculty PIs
-* Faculty Labs
+# Organization
+## Institute Centers
+Institute Centers organize faculty by research area and by project.  Stating Centers exist indefinitely to provide community, share resources, and perform collaborative research.  Award Based Centers result from center-level grants to provide visibility and community.
+
+### Standing Centers
+* Radar & Remote Sensing - Shannon Blunt, Director
+* High Assurance & Secure Systems - Bo Luo, Director
+* Communications, Networking & Optics - Ron Hui, Director
+* Mathematical & Scientific Computing - Suzanne Shontz, Director
+### Award Based Centers
+* CHASSI (Pending) - Michael Branicky, Lead PI
+* Science of Security Lablet - Perry Alexander, Lead PI
+
+## Institute People
+Faculty PIs are our heart and soul. The Center exists to reduce the friction of their research enterprise.  Each PI is a small business with the Institute providing support. Tenure Track and Research Faculty are expected to bring in extramural funding as necessary for their work.  Students and staff supported by a PI form the PI's lab.  The lab organization is up to the PI's discretion.
+### Director
+The Director is a PI who additionally keeps the lights on, makes sure we have great staff support, and generally tries to keep The University out of the other PIs' hair.
+### Tenure Track Faculty PI Labs
+* One or more PIs
+* Student Researchers
+* Researcher Professionals
+### Research Faculty PI Labs
+* One or more PIs
 * Student Researchers
 * Postdoc Researchers
+### Associate Director Education & Outreach (Proposed)
+* Industry Liaison performing community outreach and event planning with assistance from KUOR
+* Research scientist(s) working in educational technologies and/or industry research
+### Associate Director Operations (Proposed)
+Responsible for facilities and space, visiting scholars, the I2S student organization, maintaining policies
 
-### Associate Director Education & Outreach
-* Industry Liaison - Outreach to industry working with KUOR
-* Outreach - Communications with constituents, event planning
-* Research Scientists - Research scientists working in educational technologies and/or industry research
-
-### Associate Director Operations
-* Facilities
-* Space
-* Visiting Scholars
-* Student Org
-* Policies
-
-#### Admin Staff
+### Admin Staff
 * Assistant to Director
-* Grants Administrator
+* Grants Administrator (Proposed)
 * Communications
-* Proposal Prep
+* Proposal Prep (Proposed)
 
-#### Tech Staff
+### Tech Staff
 * Sysadmin Staff
 * Technical Staff
 
-## Standing Centers
-* Radar & Remote Sensing - Shannon Blunt
-* High Assurance & Secure Systems - Bo Luo
-* Communications, Networking & Optics - Ron Hui
-* Mathematical & Scientific Computing - Suzanne Shontz
-
-## Contract Centers (
-* CHASSI - Michael Branicky
-* SoS Lablet - Perry Alexander
-
-## Institute Facilities
+# Facilities
 * Kansas Applied Research Lab (KARL)
 * RF Measurement Lab (RF Lab)
 * Compute Lab (Old Cold Room)
-* Optics Lab (Ron, Alessandro, Shima)
+* Optics Lab (Various optical research spaces)
 * HPC Lab (Cluster & File Storage)
-* Cyberphysical Lab (New)
-* Cybersecurity Lab (New, Virtual)
-* Blockchain Lab (New, Virtual)
----
-* 7 July 2021 - Updated Center list to include Suzanne as Director of the mathematics & scientific computing lab.
-* 7 July 2021 - Updated Center list to combine Optics and Comm & Networking under Ron.
-
-*Center* becomes *Institute* and *Lab* becomes *Center* and faculty will have associated labs. Facilities remain the same. This is consistent with how other KU research centers are structure.
-
-Centers and Center Directors will plan initiatives and organize research efforts. Center Directors will have an annual budget based on Center's overhead.  Center Directors will have an associated stipend.
-
-Education and Outreach will be a standing Center focused on educational technology and education-based outreach. The objective is for Education and Outreach to be 100% grant funded with the exception of the Associate Director. Strong feelings among PIs that this is a substantial growth area.
-
-Research PIs are professional research scientists, what we used to call research faculty.  They have all the responsibilities and privileges as tenure track faculty without the teaching and department service.  The intent is for Research PIs to be partially grant funded.
-
-Associate Director Operations will be an I2S PI who plays the same role as our now defunct Associate Director position.  Associate Director Operations will have an associated stipend.
-
-Tech Staff Director and Admin Staff Director will represent and assist I2S staff.  This role is less oversight and more support.
-
-Standing Centers are core I2O Centers that define our research areas.  They will be reviewed and updated regularly.  Contract Centers are I2O Centers associated with specific contracts with defined funding periods.  They may become Core Centers, but start their lives as contract activities.
-
-Facilities define our available resources.  They are both physical and virtual.  Our current labs will become facilities and we will add new facilities to support ongoing research.  The Old Cold Room will become a physical space with controlled access to specialized computing.  This will alleviate space issues in the current RF lab.
+* Cyberphysical & Embedded Systems Lab (Proposed)
+* Cybersecurity Lab (Proposed, Virtual)
+* Blockchain Lab (Proposed, Virtual)
