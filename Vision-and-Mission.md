@@ -21,25 +21,22 @@ Institute Centers organize faculty by research area and by project.  Stating Cen
 * Science of Security Lablet - Perry Alexander, Lead PI
 
 ## Institute People
+Faculty PIs are our heart and soul. The Center exists to reduce the friction of their research enterprise.  Each PI is a small business with the Institute providing support. Tenure Track and Research Faculty are expected to bring in extramural funding as necessary for their work.  Students and staff supported by a PI form the PI's lab.  The lab organization is up to the PI's discretion.
 ### Director
-### Faculty PIs
-* Faculty Labs - Associated with individual faculty members as a way of organizing students and researchers to encourage community.
-* Student Researchers - UGrad through PhD
-* Researcher Professionals - Postdoc and Research Faculty
-### Research Faculty PIs
-* Faculty Labs
+The Director is a PI who additionally keeps the lights on, makes sure we have great staff support, and generally tries to keep The University out of the other PIs' hair.
+### Tenure Track Faculty PI Labs
+* One or more PIs
+* Student Researchers
+* Researcher Professionals
+### Research Faculty PI Labs
+* One or more PIs
 * Student Researchers
 * Postdoc Researchers
-### Associate Director Education & Outreach
-* Industry Liaison - Outreach to industry working with KUOR
-* Outreach - Communications with constituents, event planning
-* Research Scientists - Research scientists working in educational technologies and/or industry research
-### Associate Director Operations
-* Facilities
-* Space
-* Visiting Scholars
-* Student Org
-* Policies
+### Associate Director Education & Outreach (Proposed)
+* Industry Liaison performing community outreach and event planning with assistance from KUOR
+* Research scientist(s) working in educational technologies and/or industry research
+### Associate Director Operations (Proposed)
+Responsible for facilities and space, visiting scholars, the I2S student organization, maintaining policies
 
 ### Admin Staff
 * Assistant to Director
@@ -55,7 +52,7 @@ Institute Centers organize faculty by research area and by project.  Stating Cen
 * Kansas Applied Research Lab (KARL)
 * RF Measurement Lab (RF Lab)
 * Compute Lab (Old Cold Room)
-* Optics Lab (Ron, Alessandro, Shima)
+* Optics Lab (Various optical research spaces)
 * HPC Lab (Cluster & File Storage)
 * Cyberphysical & Embedded Systems Lab (Proposed)
 * Cybersecurity Lab (Proposed, Virtual)
