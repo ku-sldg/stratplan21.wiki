@@ -11,7 +11,7 @@ Sustain and grow national leadership in the creation, dissemination, and commerc
 Institute Centers organize faculty by research area and by project.  Stating Centers exist indefinitely to provide community, share resources, and perform collaborative research.  Award Based Centers result from center-level grants to provide visibility and community.  The Institute/Center model is adopted from the structure common to other major KU research centers.
 
 ### Standing Centers
-* Radar & Remote Sensing - Shannon Blunt, Director
+* Radar Systems & Remote Sensing - Shannon Blunt, Director
 * High Assurance & Secure Systems - Bo Luo, Director
 * Communications, Networking & Optics - Ron Hui, Director
 * Mathematical & Scientific Computing - Suzanne Shontz, Director
