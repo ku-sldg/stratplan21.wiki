@@ -1,4 +1,3 @@
-# Institute for Information Sciences
 
 ## Director
 ### Faculty PIs
@@ -23,13 +22,13 @@
 * Student Org
 * Policies
 
-#### Office Manager (Admin Staff)
+#### Admin Staff
 * Assistant to Director
 * Grants Administrator
 * Communications
 * Proposal Prep
 
-#### Tech Staff Director (Tech Staff)
+#### Tech Staff
 * Sysadmin Staff
 * Technical Staff
 
@@ -39,7 +38,7 @@
 * Communications, Networking & Optics - Ron Hui
 * Mathematical & Scientific Computing - Suzanne Shontz
 
-## Contract Centers
+## Contract Centers (
 * CHASSI - Michael Branicky
 * SoS Lablet - Perry Alexander
 
