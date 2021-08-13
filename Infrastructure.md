@@ -1,3 +1,5 @@
+_This page is a work in progress and is far from complete.  We will work together to define what our facilities should look like and what steps we and KU need to take to get us there._
+
 ## Computing
 * File Server
 * Network
